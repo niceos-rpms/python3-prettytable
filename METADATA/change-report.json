@@ -1,0 +1,63 @@
+{
+  "actions": [],
+  "diff": {
+    "package": "python3-prettytable",
+    "package_fields": {
+      "epoch": {
+        "changed": false,
+        "new": null,
+        "old": null
+      },
+      "evr": {
+        "changed": false,
+        "new": "3.16.0-1",
+        "old": "3.16.0-1"
+      },
+      "name": {
+        "changed": false,
+        "new": "python3-prettytable",
+        "old": "python3-prettytable"
+      },
+      "release": {
+        "changed": false,
+        "new": "1",
+        "old": "1"
+      },
+      "version": {
+        "changed": false,
+        "new": "3.16.0",
+        "old": "3.16.0"
+      }
+    },
+    "sources": {
+      "added": [],
+      "changed_same_name": [],
+      "kind_or_index_changed": [],
+      "new_total": 1,
+      "old_total": 1,
+      "removed": [],
+      "unchanged": [
+        "prettytable-3.16.0.tar.gz"
+      ]
+    },
+    "spec": {
+      "changed_vs_dst": false,
+      "changed_vs_lock": false,
+      "dst_sha256": "5990d2629b3faae431949e0bd90adaf5f1eecf38f9c7e4abc351473b30a9d0d0",
+      "exists_in_core": true,
+      "new_sha256": "5990d2629b3faae431949e0bd90adaf5f1eecf38f9c7e4abc351473b30a9d0d0",
+      "old_lock_sha256": "5990d2629b3faae431949e0bd90adaf5f1eecf38f9c7e4abc351473b30a9d0d0"
+    },
+    "spec_file": "python3-prettytable.spec",
+    "status": "existing"
+  },
+  "dry_run": false,
+  "generator": {
+    "name": "mkcore.py",
+    "vendor": "NiceSOFT",
+    "version": "4.0"
+  },
+  "mode": "update",
+  "package": "python3-prettytable",
+  "run_id": "20260427T175349Z"
+}

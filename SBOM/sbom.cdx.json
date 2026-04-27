@@ -1,0 +1,134 @@
+{
+  "bomFormat": "CycloneDX",
+  "components": [
+    {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "http://code.google.com/p/prettytable"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "BSD-3-Clause"
+          }
+        }
+      ],
+      "name": "python3-prettytable",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "python3-prettytable"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "3.16.0-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "5990d2629b3faae431949e0bd90adaf5f1eecf38f9c7e4abc351473b30a9d0d0"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "85b5859aac59dd9d2a2b2399892854a710f69a4268d95d107cbfdec91633d8db"
+        }
+      ],
+      "purl": "pkg:rpm/python3-prettytable@3.16.0-1",
+      "type": "library",
+      "version": "3.16.0-1"
+    },
+    {
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "3c64b31719d961bf69c9a7e03d0c1e477320906a98da63952bc6698d6164ff57"
+        }
+      ],
+      "name": "prettytable-3.16.0.tar.gz",
+      "properties": [
+        {
+          "name": "niceos:source_kind",
+          "value": "Source"
+        },
+        {
+          "name": "niceos:source_index",
+          "value": "0"
+        },
+        {
+          "name": "niceos:source_token",
+          "value": "https://files.pythonhosted.org/packages/99/b1/85e18ac92afd08c533603e3393977b6bc1443043115a47bb094f3b98f94f/prettytable-3.16.0.tar.gz"
+        },
+        {
+          "name": "niceos:pool_path",
+          "value": "prettytable-3.16.0.tar.gz"
+        }
+      ],
+      "type": "file"
+    },
+    {
+      "name": "prettytable",
+      "properties": [
+        {
+          "name": "niceos:shadow_of_rpm",
+          "value": "python3-prettytable"
+        },
+        {
+          "name": "niceos:package_dir",
+          "value": "python3-prettytable"
+        }
+      ],
+      "purl": "pkg:pypi/prettytable@3.16.0",
+      "type": "library",
+      "version": "3.16.0"
+    }
+  ],
+  "metadata": {
+    "component": {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "http://code.google.com/p/prettytable"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "BSD-3-Clause"
+          }
+        }
+      ],
+      "name": "python3-prettytable",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "python3-prettytable"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "3.16.0-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "5990d2629b3faae431949e0bd90adaf5f1eecf38f9c7e4abc351473b30a9d0d0"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "85b5859aac59dd9d2a2b2399892854a710f69a4268d95d107cbfdec91633d8db"
+        }
+      ],
+      "purl": "pkg:rpm/python3-prettytable@3.16.0-1",
+      "type": "library",
+      "version": "3.16.0-1"
+    },
+    "tools": [
+      {
+        "name": "mkcore.py",
+        "vendor": "NiceSOFT",
+        "version": "4.0"
+      }
+    ]
+  },
+  "specVersion": "1.4",
+  "version": 1
+}

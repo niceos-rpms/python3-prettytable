@@ -1,0 +1,105 @@
+{
+  "cpe_candidates": [
+    {
+      "confidence": 0.15,
+      "cpe": "cpe:2.3:a:python3-prettytable:python3-prettytable:*:*:*:*:*:*:*:*",
+      "reason": "fallback package name"
+    }
+  ],
+  "dependencies_from_spec": {
+    "BuildRequires": [
+      "python3-devel",
+      "python3-packaging",
+      "python3-pip",
+      "python3-setuptools",
+      "python3-setuptools_scm",
+      "python3-typing-extensions",
+      "python3-xml"
+    ],
+    "Requires": [
+      "python3"
+    ]
+  },
+  "generator": {
+    "name": "mkcore.py",
+    "vendor": "NiceSOFT",
+    "version": "4.0"
+  },
+  "identifiers": {
+    "purl_pypi": "pkg:pypi/prettytable@3.16.0",
+    "purl_rpm": "pkg:rpm/python3-prettytable@3.16.0-1"
+  },
+  "language_ecosystems": {
+    "pypi": {
+      "enabled": true,
+      "name": "prettytable",
+      "version": "3.16.0"
+    }
+  },
+  "last_diff_summary": {
+    "has_changes": false,
+    "sources_added": 0,
+    "sources_changed_same_name": 0,
+    "sources_removed": 0,
+    "spec_changed": false
+  },
+  "lock_sha256": "85b5859aac59dd9d2a2b2399892854a710f69a4268d95d107cbfdec91633d8db",
+  "metadata_format": 2,
+  "package_dir": "python3-prettytable",
+  "package_dir_policy": "spec-basename",
+  "paths": {
+    "change_report": "METADATA/change-report.json",
+    "extra_gost_manifest": "SOURCES/sources.extra.gost",
+    "extra_sha256_manifest": "SOURCES/sources.extra.sha256",
+    "gost_manifest": "SOURCES/sources.gost",
+    "grype": null,
+    "lock": "SOURCES/sources.lock.json",
+    "openvex": null,
+    "sbom": "SBOM/sbom.cdx.json",
+    "sha256_manifest": "SOURCES/sources.sha256",
+    "sources_dir": "SOURCES",
+    "spec": "SPECS/python3-prettytable.spec",
+    "trivy": null,
+    "vulns_summary": null
+  },
+  "sources": {
+    "items": [
+      {
+        "dst_name": "prettytable-3.16.0.tar.gz",
+        "gost12": "90ffde90e629228f1519046afa4545490a9817d14a03c4ac0e1428be27ae5c2a",
+        "index": 0,
+        "kind": "Source",
+        "pool_path": "prettytable-3.16.0.tar.gz",
+        "remote_url": "https://files.pythonhosted.org/packages/99/b1/85e18ac92afd08c533603e3393977b6bc1443043115a47bb094f3b98f94f/prettytable-3.16.0.tar.gz",
+        "sha256": "3c64b31719d961bf69c9a7e03d0c1e477320906a98da63952bc6698d6164ff57",
+        "size": 66276,
+        "token": "https://files.pythonhosted.org/packages/99/b1/85e18ac92afd08c533603e3393977b6bc1443043115a47bb094f3b98f94f/prettytable-3.16.0.tar.gz",
+        "wanted": "prettytable-3.16.0.tar.gz"
+      }
+    ],
+    "patches_total": 0,
+    "sources_total": 1,
+    "total": 1
+  },
+  "spec": {
+    "epoch": null,
+    "evr": "3.16.0-1",
+    "gost12": "8a63d5638da6a0e2f98e95d88df35d78d0b573ac3a28e3a650cbc1818036c3c0",
+    "license": "BSD-3-Clause",
+    "name_tag": "python3-prettytable",
+    "preprocessed_sha256": "dfdf89a5600e3fc553f7da3d7fde1c97aa00af4113248414c55c1df20260dfba",
+    "release": "1",
+    "sha256": "5990d2629b3faae431949e0bd90adaf5f1eecf38f9c7e4abc351473b30a9d0d0",
+    "summary": "Library for displaying tabular data in a visually appealing ASCII format",
+    "url": "http://code.google.com/p/prettytable",
+    "version": "3.16.0"
+  },
+  "upstream_hints": {
+    "github": [],
+    "gitlab": [],
+    "hosts": [
+      "code.google.com",
+      "files.pythonhosted.org"
+    ]
+  }
+}

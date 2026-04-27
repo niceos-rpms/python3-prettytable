@@ -1,0 +1,42 @@
+{
+  "counts": {
+    "patches": 0,
+    "sources": 1,
+    "total": 1
+  },
+  "items": [
+    {
+      "dst_name": "prettytable-3.16.0.tar.gz",
+      "gost12": "90ffde90e629228f1519046afa4545490a9817d14a03c4ac0e1428be27ae5c2a",
+      "index": 0,
+      "kind": "Source",
+      "pool_path": "prettytable-3.16.0.tar.gz",
+      "remote_url": "https://files.pythonhosted.org/packages/99/b1/85e18ac92afd08c533603e3393977b6bc1443043115a47bb094f3b98f94f/prettytable-3.16.0.tar.gz",
+      "sha256": "3c64b31719d961bf69c9a7e03d0c1e477320906a98da63952bc6698d6164ff57",
+      "size": 66276,
+      "token": "https://files.pythonhosted.org/packages/99/b1/85e18ac92afd08c533603e3393977b6bc1443043115a47bb094f3b98f94f/prettytable-3.16.0.tar.gz",
+      "wanted": "prettytable-3.16.0.tar.gz"
+    }
+  ],
+  "lock_format": 2,
+  "package": {
+    "dir": "python3-prettytable",
+    "dir_policy": "spec-basename",
+    "epoch": null,
+    "evr": "3.16.0-1",
+    "name": "python3-prettytable",
+    "release": "1",
+    "version": "3.16.0"
+  },
+  "rpmspec_context": {
+    "defines": [],
+    "with": [],
+    "without": []
+  },
+  "spec": {
+    "file": "python3-prettytable.spec",
+    "gost12": "8a63d5638da6a0e2f98e95d88df35d78d0b573ac3a28e3a650cbc1818036c3c0",
+    "preprocessed_sha256": "dfdf89a5600e3fc553f7da3d7fde1c97aa00af4113248414c55c1df20260dfba",
+    "sha256": "5990d2629b3faae431949e0bd90adaf5f1eecf38f9c7e4abc351473b30a9d0d0"
+  }
+}
